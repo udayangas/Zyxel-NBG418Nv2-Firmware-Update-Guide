@@ -1,0 +1,21 @@
+# ----------------------------------------------------------------------
+# Zyxel NBG-418N v2 Firmware Update Guide .gitignore
+# ----------------------------------------------------------------------
+/private_files/
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+ehthumbs.db
+desktop.ini
+.vscode/
+*~
+.#*
+*.swp
+*.swo
+/build/
+/dist/
+/temp/
+*.log
+*.tmp
+*.bak
